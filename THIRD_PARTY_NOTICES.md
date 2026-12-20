@@ -14,4 +14,4 @@ Minecraft, Forge, Mojang mappings and game assets are not licensed by this repos
 
 ## Build scope
 
-The open-source build is intentionally unobfuscated and unsigned. Commercial release tooling, private keys, account services and server configuration are not part of this repository.
+The source-available build is intentionally unobfuscated and unsigned. Commercial release tooling, private keys, account services and server configuration are not part of this repository.

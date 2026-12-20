@@ -74,6 +74,6 @@ pwsh -NoProfile -File .\build-open-source.ps1 `
 
 ## 许可证与边界
 
-项目代码按 [GNU GPL v3](LICENSE) 发布。第三方组件见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。Minecraft、Forge、Mojang 映射及其他游戏资产不属于本项目，也不随发布包分发。
+项目原创代码按 [MITNC-1.0](LICENSE) 源码可见许可证发布。第三方组件见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。Minecraft、Forge、Mojang 映射及其他游戏资产不属于本项目，也不随发布包分发。
 
 本项目只用于自建服务器、单机存档、兼容性研究与获得明确许可的测试环境。维护者不为未经授权的服务器使用提供规避检测或对抗支持。
